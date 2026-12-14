@@ -1,12 +1,12 @@
 # mitchellberg.org
 
-the real-name site: résumé, projects and contact. same catppuccin windows as
-[3hz.dev](https://3hz.dev) and [naftaliro.dev](https://naftaliro.dev). plain html, css and js, no build step.
+résumé, projects and contact. catppuccin windows, plain html, css and js, no build step.
 
 | file | what it is |
 | --- | --- |
 | `index.html` | the whole site. every box is a `<section class="win">` |
 | `404.html` | the not-found page |
+| `_tools/og.py` | redraws `assets/img/og.png`, the card that shows when a link is shared (`pip3 install pillow fonttools brotli`, run from the repo root) |
 | `assets/css/style.css` | palettes at the top, then the bar, windows, sections, phones, and print |
 | `assets/js/main.js` | the flavor switcher and the wallpaper. that's all the js |
 | `assets/fonts/` | iosevka aile (body), iosevka (the terminal bits), silkscreen (the logo), trimmed to what the site uses |
